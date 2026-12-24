@@ -153,7 +153,7 @@
 | m3u8 | 点播 |  是  | ---- |
 | hls | 直播 |  是  | ---- |
 | flv | 点播 |  是  | --- |
-| http-flv | 直播 |  是  | CodecID=12 |
+| http-flv | 直播 |  是  | CodecID=12 或 Enhanced FLV hvc1 |
 | http-ts | 直播 |  是  | ---- |
 | http-hevc | 直播 |  是  | ---- |
 | http-hevc | 点播 |  是  | ---- |

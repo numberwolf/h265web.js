@@ -146,7 +146,7 @@ Loading `static/h265web.js` prints `[h265web.js] SDK script loaded: https://gith
 | m3u8 | Video on demand |  Y  | ---- |
 | hls | Live |  Y  | ---- |
 | flv | Video on demand |  Y  | ---- |
-| http-flv | Live |  Y  | CodecID=12 |
+| http-flv | Live |  Y  | CodecID=12 or Enhanced FLV hvc1 |
 | http-ts | Live |  Y  | ---- |
 | http-hevc | Live |  Y  | ---- |
 | http-hevc | Video on demand |  Y  | ---- |
